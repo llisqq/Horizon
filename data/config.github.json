@@ -103,27 +103,6 @@
         "url": "https://antigravity.google/blog/rss.xml"
       },
       {
-        "category": "gemini",
-        "enabled": true,
-        "name": "开发者论坛 Gemini API 分区",
-        "profile": "tech-news",
-        "url": "https://discuss.ai.google.dev/c/gemini-api/4.rss"
-      },
-      {
-        "category": "ai-studio",
-        "enabled": true,
-        "name": "开发者论坛 AI Studio 分区",
-        "profile": "tech-news",
-        "url": "https://discuss.ai.google.dev/c/google-ai-studio/8.rss"
-      },
-      {
-        "category": "antigravity",
-        "enabled": true,
-        "name": "开发者论坛 Antigravity 分区",
-        "profile": "tech-news",
-        "url": "https://discuss.ai.google.dev/c/google-antigravity/64.rss"
-      },
-      {
         "category": "github-sdk",
         "enabled": true,
         "name": "GitHub gemini-cli Releases",
