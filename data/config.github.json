@@ -1,17 +1,17 @@
 {
   "ai": {
-    "analysis_concurrency": 2,
+    "analysis_concurrency": 1,
     "api_key_env": "GOOGLE_API_KEY",
-    "enrichment_concurrency": 2,
+    "enrichment_concurrency": 1,
     "languages": [
       "zh",
       "en"
     ],
     "max_tokens": 8192,
-    "model": "gemini-2.0-flash",
+    "model": "gemini-2.5-flash",
     "provider": "gemini",
     "temperature": 0.3,
-    "throttle_sec": 5
+    "throttle_sec": 7
   },
   "collection": {
     "time_window_hours": 24
