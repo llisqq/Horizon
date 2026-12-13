@@ -1,17 +1,18 @@
 {
   "ai": {
-    "analysis_concurrency": 1,
-    "api_key_env": "GOOGLE_API_KEY",
-    "enrichment_concurrency": 1,
+    "analysis_concurrency": 3,
+    "api_key_env": "OPENAI_API_KEY",
+    "enrichment_concurrency": 3,
     "languages": [
       "zh",
       "en"
     ],
     "max_tokens": 8192,
-    "model": "gemini-3.6-flash",
-    "provider": "gemini",
+    "model": "gpt-4o-mini",
+    "provider": "openai",
     "temperature": 0.3,
-    "throttle_sec": 13
+    "throttle_sec": 2,
+    "base_url": "https://api.chatanywhere.tech/v1"
   },
   "collection": {
     "time_window_hours": 24
