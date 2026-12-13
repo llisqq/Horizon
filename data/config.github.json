@@ -8,10 +8,10 @@
       "en"
     ],
     "max_tokens": 8192,
-    "model": "gemini-2.5-flash",
+    "model": "gemma-4-31b-it",
     "provider": "gemini",
     "temperature": 0.3,
-    "throttle_sec": 7
+    "throttle_sec": 10
   },
   "collection": {
     "time_window_hours": 24
